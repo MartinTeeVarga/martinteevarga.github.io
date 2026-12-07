@@ -1,0 +1,10 @@
+title: Martin Varga
+url: https://martinteevarga.github.io
+lang: en
+permalink: /blog/:year/:month/:day/:title/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

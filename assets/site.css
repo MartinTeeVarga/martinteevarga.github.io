@@ -1,0 +1,36 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.55;
+}
+
+body {
+  margin: 0;
+  background: Canvas;
+  color: CanvasText;
+}
+
+main {
+  max-width: 40rem;
+  margin-inline: auto;
+  padding: clamp(2.5rem, 12vw, 7rem) clamp(1.25rem, 5vw, 2rem);
+}
+
+.projects {
+  margin: 0;
+  padding-left: 1.15em;
+}
+
+.projects li + li {
+  margin-top: 1.5rem;
+}
+
+.projects a {
+  font-size: 1.125rem;
+  font-weight: 650;
+  text-underline-offset: 0.18em;
+}
+
+.projects p {
+  margin: 0.2rem 0 0;
+}
